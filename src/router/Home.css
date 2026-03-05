@@ -1,0 +1,399 @@
+.a1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  min-height: 100vh;
+  position: relative;
+  padding: 40px;
+}
+
+.a2 {
+  position: absolute;
+  left: 40px;
+}
+
+.imgBox {
+  width: 120px;
+  aspect-ratio: 1 / 1;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.imgBox img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.a3 {
+  text-align: center;
+}
+.a3 p{
+    padding-bottom: 150px;
+    font-size: 50px;
+}
+.topText {
+  font-size: 20px;
+  color: #1f2937;
+  margin-bottom: 20px;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.line {
+  width: 60px;
+  height: 4px;
+  background: #3b82f6;
+  margin: 15px auto 0;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .a1 {
+    flex-direction: column;
+  }
+
+  .a2 {
+    position: static;
+    margin-bottom: 20px;
+    left: 15px;
+    top: 150px;
+    
+  }
+  .a2{
+    display: none;
+  }
+
+  .title {
+    font-size: 32px;
+  }
+}
+.b1 {
+  position: relative;
+  min-height: 100vh;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 40px;
+  position: relative;
+}
+
+.aaa {
+  position: absolute;
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 1;
+  background-size: cover;
+  background-position: center;
+  opacity: 1;
+  left: 0px;
+  transition: 0.4s;
+  animation: asss 1s;
+  animation-duration: 1s;
+}
+.ss {
+  position: absolute;
+  width: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 2;
+  background-size: cover;
+  background-position: center;
+  opacity: 1;
+  right: 0px;
+    animation: sss 1s;
+  animation-duration: 1s;
+}
+
+.b2 {
+  text-align: center;
+  z-index: 2;
+  animation: ss 1s;
+  animation-duration: 1s;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.line {
+  width: 60px;
+  height: 4px;
+  background: #3b82f6;
+  margin: 15px auto 0;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 50px;
+    text-align: center;
+    padding-right: 0px;
+  }
+
+}
+@keyframes asss {
+    0%{   
+         opacity: 1;
+        left: 0px;
+    }
+    50%{
+
+          opacity: 0.3;
+        left: -50px;
+    }
+    100%{
+                 opacity: 1;
+         left: 0px;
+    }
+}
+@keyframes sss {
+    0%{   
+         opacity: 1;
+        right: 0px;
+    }
+    50%{
+
+          opacity: 0.3;
+        right: -50px;
+    }
+    100%{
+                 opacity: 1;
+         right: 0px;
+    }
+}
+@keyframes ss {
+    0%{   
+         opacity: 0;
+    }
+
+    100%{
+        opacity: 1;
+    }
+}
+
+.img{
+  transform: translateY(80px);
+  animation-name: animate23;
+  animation-duration: 2s;
+  animation-delay: 2s;
+  animation-iteration-count: 1;
+}
+@keyframes animate23 {
+  from{
+    opacity: .1;
+  }
+  to{
+    opacity: 1;
+  }
+}
+
+.asosiy{
+  width: 100%;
+  height: 100vh;
+  background: white;
+}
+.input{
+  width: 30%;
+  height: 70%;
+  transform: translateY(-480px) translateX(200px);
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  
+}
+@keyframes animate20 {
+  from{
+    transform: translateX(-200px);
+    opacity: .1;
+  }
+  to{
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.text{
+  font-size: 33px;
+  font-weight: 700;
+  animation-name: animate20;
+  animation-duration: 2s;
+  animation-delay: 2s;
+  animation-iteration-count: 1;
+}
+.text1{
+  color: #7d7987;
+  font-size: 17.5px;
+  animation-name: animate20;
+  animation-duration: 2s;
+  animation-delay: 2s;
+  animation-iteration-count: 1;
+}
+input{
+  width: 90%;
+  height: 52px;
+  border-radius: 15px;
+  border: none;
+  outline: none;
+  padding-left: 25px;
+  font-size: 17px;
+  color: #7d7987;
+  transition: .3s ease;
+  margin: 3px 0px;
+  animation-name: animate20;
+  animation-duration: 2s;
+  animation-delay: 2s;
+  animation-iteration-count: 1;
+}
+input:focus{
+  border: 1px solid #458ff6;
+  border-left: 10px solid #458ff6;
+}
+.btn{
+  width: 90%;
+  height: 45px;
+  border: none;
+  outline: none;
+  background: #458ff6;
+  border-radius: 15px;
+  font-size: 17px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  animation-name: animate20;
+  animation-duration: 2s;
+  animation-delay: 2s;
+  animation-iteration-count: 1;
+}
+.img-div{
+  width: 35%;
+  height: 50%;
+  transform: translateY(-920px) translateX(750px);
+  display: flex;
+  align-items: center;
+  border-radius: 5%;
+  
+}
+.img4{
+  width: 100%;
+  height: 100%;
+  border-radius: 5%;
+  animation-name: animate21;
+  animation-duration: 2s;
+  animation-delay: 2s;
+  animation-iteration-count: 1;
+}
+@keyframes animate21 {
+  from{
+    transform: scale(.3);
+    opacity: .1;
+  }
+  to{
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+.img-div1{
+  width: 14%;
+  height: 22%;
+  transform: translateY(-1200px) translateX(750px);
+}
+.img6{
+  width: 40%;
+  transform: translateX(680px) translateY(40px);
+  animation-name: animate22;
+  animation-duration: 2s;
+  animation-delay: 2s;
+  animation-iteration-count: 1;
+  transition: .3s ease;
+}
+@keyframes animate22 {
+  from{
+    opacity: .1;
+  } 
+  to{
+    opacity: 1;
+  }
+}
+@media (max-width: 1024px) {
+
+  .input{
+    width: 50%;
+    transform: translateY(-420px) translateX(80px);
+  }
+
+  .img-div{
+    width: 45%;
+    transform: translateY(-780px) translateX(480px);
+  }
+
+  .img-div1{
+    transform: translateY(-1000px) translateX(480px);
+  }
+
+  .img6{
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .asosiy{
+    height: auto;
+    padding: 40px 20px;
+  }
+
+  .img{
+    width: 100%;
+    height: auto;
+  }
+
+  .input{
+    width: 100%;
+    height: auto;
+    transform: none;
+    margin-top: 30px;
+  }
+
+  .img-div{
+    width: 100%;
+    height: auto;
+    transform: none;
+    margin-top: 30px;
+    justify-content: center;
+  }
+
+  .img4{
+    height: auto;
+  }
+
+  .img-div1{
+    width: 100%;
+    transform: none;
+    margin-top: 20px;
+    text-align: center;
+  }
+
+  .img6{
+    width: 120px;
+    transform: none;
+  }
+
+  input, .btn{
+    width: 100%;
+  }
+
+}
